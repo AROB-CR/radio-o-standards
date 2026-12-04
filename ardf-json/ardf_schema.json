@@ -166,6 +166,11 @@
                           "SEPARATOR"
                         ],
                         "description": "Type of the control - regular, beacon, separator"
+                      },
+                      "random_order": {
+                        "type": "boolean",
+                        "default": false,
+                        "description": "For an ORIENTEERING course, consecutive visits marked true may be completed in any order within that group. An omitted or false flag marks a visit in its specified position."
                       }
                     }
                   }
