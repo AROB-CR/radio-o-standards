@@ -310,6 +310,7 @@
                 },
                 "leg": {
                   "type": "integer",
+                  "minimum": 1,
                   "description": "Number of the team's leg that the competitors runs in."
                 },
                 "result": {
@@ -421,6 +422,9 @@
             "items": {
               "type": "object",
               "description": "One team in a race (used for e.g. relay race).",
+              "required": [
+                "category"
+              ],
               "properties": {
                 "team_id": {
                   "type": "integer",
@@ -437,6 +441,11 @@
                 "club_shortcut": {
                   "type": "string",
                   "description": "Shortcut of the club that registered and manages the team, e.g. ASP. Members may belong to other clubs."
+                },
+                "start_number": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "description": "Team's start number"
                 },
                 "result": {
                   "type": "object",
