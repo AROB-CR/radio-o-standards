@@ -434,6 +434,10 @@
                   "type": "string",
                   "description": "Name of the category that the team competes in."
                 },
+                "club_shortcut": {
+                  "type": "string",
+                  "description": "Shortcut of the club that registered and manages the team, e.g. ASP. Members may belong to other clubs."
+                },
                 "result": {
                   "type": "object",
                   "description": "Team's result - does not contain the individual punches (these are saved in competitor's section).",
