@@ -423,6 +423,7 @@
               "type": "object",
               "description": "One team in a race (used for e.g. relay race).",
               "required": [
+                "team_id",
                 "category"
               ],
               "properties": {
