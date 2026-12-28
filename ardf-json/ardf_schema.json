@@ -437,7 +437,7 @@
                 },
                 "category": {
                   "type": "string",
-                  "description": "Name of the category that the team competes in."
+                  "description": "Name of the category that the team competes in. Team members may have different controls; each member's controls are defined by the category given in their competitor_category."
                 },
                 "club_shortcut": {
                   "type": "string",
