@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "ARDF JSON v1.1b",
+  "title": "ARDF JSON v1.2b",
   "description": "Data standard for storing ARDF competition data",
   "type": "object",
   "required": [
